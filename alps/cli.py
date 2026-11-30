@@ -7,6 +7,10 @@
         one task's grid, or a shard of it (Slurm array tasks)
     python -m alps report --experiment E [--tasks "parrot"] [--no-pdf] [key=value ...]
         the report alone, rebuilt from the run store
+    python -m alps figures --experiment E [--tasks "parrot"] [--sampler-task cameraman]
+        the paper's figures, from the run store
+    python -m alps files --experiment E [--all-pt]
+        the store files the report and figures read, one per line (rsync --files-from)
 
 ``key=value`` overrides a config entry by its dotted path, the value parsed as
 YAML (``optim.epochs=300``, ``seeds=2``, ``conditions=[clean]``), over every
@@ -86,8 +90,26 @@ def cmd_report(a):
     from alps import experiment, pipeline
     exp = _experiment(a)
     pipeline.report_all(experiment.subset(exp, a.tasks), a.out or exp['report'], store=exp['store'],
-                        pdf=not a.no_pdf, title=exp['title'], description=exp['description'],
-                        names=exp['names'], lam_fit=exp['lam_fit'])
+                        pdf=not a.no_pdf, title=exp['title'], names=exp['names'],
+                        lam_fit=exp['lam_fit'])
+
+
+def cmd_figures(a):
+    from alps import experiment, figures
+    exp = _experiment(a)
+    out = Path(a.out) if a.out else exp['report'] / 'figures'
+    for p in figures.figures(experiment.subset(exp, a.tasks), out, exp['store'], exp['names'],
+                             exp['lam_fit'], sampler_task=a.sampler_task, epochs=a.epochs):
+        print(p)
+
+
+def cmd_files(a):
+    from alps import experiment, pipeline
+    exp = _experiment(a)
+    names = {}
+    for cfg, _ in experiment.subset(exp, a.tasks):
+        names.update(dict.fromkeys(pipeline.store_files(cfg, None if a.all_pt else (0,))))
+    print('\n'.join(names))
 
 
 def cmd_show(a):
@@ -139,6 +161,22 @@ def main(argv=None):
     s.add_argument('--out', help="default: the experiment's report directory")
     s.add_argument('--no-pdf', action='store_true', help='write the LaTeX without compiling it')
     s.set_defaults(fn=cmd_report)
+
+    s = sub.add_parser('figures', help="the paper's figures, from the run store")
+    common(s)
+    s.add_argument('--tasks', help='a subset of its tasks, space-separated')
+    s.add_argument('--out', help="default: <the experiment's report directory>/figures")
+    s.add_argument('--sampler-task', help='the image under the sampler figure (default: the first task)')
+    s.add_argument('--epochs', type=int, nargs='+', default=[0, 200, 400, 1000],
+                   help='the epochs the sampler figure shows (default: 0 200 400 1000)')
+    s.set_defaults(fn=cmd_figures)
+
+    s = sub.add_parser('files', help='list the store files the report and figures read (for rsync)')
+    common(s)
+    s.add_argument('--tasks', help='a subset of its tasks, space-separated')
+    s.add_argument('--all-pt', action='store_true',
+                   help="every run's predictions (.pt), not only seed 0's")
+    s.set_defaults(fn=cmd_files)
 
     s = sub.add_parser('show', help='print one setting of an experiment (for scripts)')
     s.add_argument('what', choices=('tasks', 'report', 'store', 'name'))

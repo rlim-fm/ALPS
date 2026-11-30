@@ -86,3 +86,45 @@ def test_grid_and_report_end_to_end(tmp_path):
     assert 'verdict' not in tex.lower() and 'helped' not in tex.lower()
     if shutil.which('pdflatex'):
         assert (out / 'results.pdf').exists()
+
+    # A copied store with predictions for seed 0 only still reports and plots.
+    for f in store.glob('*_s1-*.pt'):
+        f.unlink()
+    assert not pipeline.missing(cfg, store)
+    cli.main(['report', *args, '--tasks', 'cameraman', '--out', str(out), '--no-pdf', *TINY])
+    cli.main(['figures', *args, '--tasks', 'cameraman', '--out', str(tmp_path / 'figs'),
+              '--sampler-task', 'cameraman', *TINY, '--epochs', '0', '3'])
+    figs = tmp_path / 'figs'
+    assert (figs / 'sampler.pdf').exists()
+    for cond in ('clean', 'jitter'):
+        assert (figs / 'cameraman' / f'curves_{cond}.pdf').exists()
+        assert (figs / 'cameraman' / f'fits_{cond}_x4.pdf').exists()
+
+
+def test_the_sampler_figure_shows_the_training_batches(monkeypatch):
+    from alps import figures, sampling, train
+    exp = experiment.load(EXPERIMENT, TINY + ['optim.epochs=12', 'penalty.multi_anchors=4'])
+    cfg = experiment.task(exp, 'cameraman')
+    arm = 'gaussian-multi-anneal1k-variance_sigma2'
+    seen = []
+    real = sampling.GaussianBatchSampler.draw_groups
+
+    def record(self, K, m):
+        out = real(self, K, m)
+        seen.append((self.sigma, out[0].clone()))
+        return out
+    monkeypatch.setattr(sampling.GaussianBatchSampler, 'draw_groups', record)
+    _, sampler, kind = next(a for a in pipeline.arms(cfg) if a[0] == arm)
+    train.run(pipeline.arm_config(cfg, sampler, kind, arm), 'jitter', 1e-4, 1, train.device('cpu'))
+    monkeypatch.setattr(sampling.GaussianBatchSampler, 'draw_groups', real)
+    draws, _ = figures.sampler_draws(cfg, arm, 1, [0, 5, 11])
+    for ep in (0, 5, 11):
+        assert draws[ep][0] == seen[ep][0] and (draws[ep][1] == seen[ep][1].numpy()).all()
+
+
+def test_files_lists_what_the_report_reads():
+    cfg = experiment.task(experiment.load(EXPERIMENT), 'parrot')
+    files = pipeline.store_files(cfg)
+    exts = [f.split('-')[-1].split('.', 1)[1] for f in files]
+    assert exts.count('json') == exts.count('spec.json') == 240 and exts.count('pt') == 24
+    assert all('_s0-' in f for f in files if f.endswith('.pt'))

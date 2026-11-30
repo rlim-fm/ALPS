@@ -207,13 +207,10 @@ def fits_mosaics(entries, cfg, out, cond, stem, gt=None):
                     row.append((f'{label} {which} (ep {ep})\n{h[k]:.2f} dB{sc}', _zoom(v, z)))
                 rows.append(row)
             if view == 'fit':
-                path, title = Path(out) / f'{stem}_{cond}_{x}.png', f'{cond} training data, seed 0: {name} eval'
+                path, title = Path(out) / f'{stem}_{cond}_{x}.png', f'{cond}, seed 0, {name}'
             else:
                 path = Path(out) / f'{stem}_{cond}_{x}_{view}.png'
-                title = (f'{cond} training data, seed 0: {name} eval. '
-                         + ('|∇g|, grey on [0, scale]' if view == 'grad' else 'Δg, blue < 0 < red on ±scale')
-                         + ',\ng = channel mean; scale = each panel\'s 99.5th pct |value|; '
-                         'ground truths by finite differences, fits by autodiff')
+                title = f'{cond}, seed 0, {name}: ' + ('|∇g|' if view == 'grad' else 'Δg (blue < 0 < red)')
             mosaic(rows, path, title=title)
             written.append(path)
     return written

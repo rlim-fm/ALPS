@@ -2,8 +2,6 @@
 trains and reports.
 
     title: ALPS                        # the report's heading (default: the name)
-    description: >                     # a paragraph under it (LaTeX allowed)
-      ...
     tasks:                             # task name -> its config (paths from the repo root)
       parrot: configs/parrot.yaml
       cameraman: {config: configs/cameraman.yaml, overrides: [seeds=5]}
@@ -25,7 +23,7 @@ import yaml
 
 from alps import cli
 
-KEYS = {'title', 'description', 'tasks', 'overrides', 'report', 'store', 'lam_fit', 'names'}
+KEYS = {'title', 'tasks', 'overrides', 'report', 'store', 'lam_fit', 'names'}
 
 
 def _names(raw, where):
@@ -38,7 +36,7 @@ def _names(raw, where):
 
 
 def load(path, overrides=(), repo=None):
-    """The experiment at ``path``: ``{name, title, description, tasks: [(cfg,
+    """The experiment at ``path``: ``{name, title, tasks: [(cfg,
     name)], report, store, lam_fit, names}``. ``overrides`` (key=value) go
     over every task after the experiment's own."""
     from alps import pipeline
@@ -64,8 +62,7 @@ def load(path, overrides=(), repo=None):
         ovs = shared + [str(o) for o in t.get('overrides') or []] + list(overrides)
         tasks.append((cli.load_config(cfg_path, ovs), str(name)))
     name = path.stem
-    return {'name': name, 'title': e.get('title') or name, 'description': e.get('description'),
-            'tasks': tasks, 'report': repo / (e.get('report') or f'reports/{name}'),
+    return {'name': name, 'title': e.get('title') or name, 'tasks': tasks, 'report': repo / (e.get('report') or f'reports/{name}'),
             'store': repo / (e.get('store') or 'results'), 'lam_fit': e.get('lam_fit'),
             'names': _names(e.get('names'), path)}
 

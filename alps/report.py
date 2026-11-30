@@ -1,10 +1,9 @@
 """The LaTeX results report, rebuilt from what is on disk.
 
-One document (``results.tex`` / ``.pdf``), a part per task (image). Each
-part has a setup section (the arms, conditions and evals) and, per
-condition, a table of every arm x lam against the control, the training and
-test curves, and the seed-0 fit mosaics with their gradient and Laplacian
-companions.
+One document (``results.tex`` / ``.pdf``), a section per task (image) and
+in it, per condition, a table of every arm x lam against the control, the
+training and test curves, and the seed-0 fit mosaics with their gradient and
+Laplacian companions; brief captions only.
 
 Statistics. Seeds are paired across arms: a seed fixes the initialization and
 the data perturbation, so an arm's run and the control's at the same seed
@@ -77,38 +76,6 @@ def _summary(v):
             'sd': float(a.std()) if len(a) > 1 else math.nan, 'n': len(a)}
 
 
-def _batch_tex(sampler, pen):
-    """What an arm's batch is, in LaTeX."""
-    if sampler.endswith('-multi'):
-        K = int(pen.get('multi_anchors', 16))
-        return (rf'{K} independent anchors, $B/{K}$ points each; the penalty within each '
-                rf"anchor's group, averaged over the {K}. Each: " + _batch_tex(sampler[:-6], pen))
-    if sampler == 'gaussian':
-        if float(pen['sigma_hot']) == float(pen['sigma_cold']):
-            sig = rf'$\sigma$ = {latex.lam(pen["sigma_hot"])} throughout'
-        else:
-            sig = (rf'$\sigma$ {latex.lam(pen["sigma_hot"])} $\to$ {latex.lam(pen["sigma_cold"])} '
-                   '(log-cosine' + (rf' over {int(pen["anneal_epochs"])} epochs, then held'
-                                    if pen.get('anneal_epochs') else '') + ')')
-        return r'anchor uniform on the pixel box; $B$ points anchor $+\,\mathcal{N}(0,\sigma^2 I)$, ' + sig
-    return r'$B$ i.i.d.\ uniform training pixels'
-
-
-PENALTY_TEX = {'variance_sigma2': r'$\operatorname{mean}_c \operatorname{Var}_{x\in b} f_c(x) / \sigma^2$',
-               'gradient': r'$\operatorname{mean}_{c,\,x\in b} \|\nabla_x f_c(x)\|^2$ (autodiff)'}
-
-
-def _conditions_tex(cfg, conds):
-    im = cfg['image']
-    desc = {'clean': r'\texttt{clean}: as given',
-            'jitter': rf'\texttt{{jitter}}: coordinates $+\,\mathcal{{N}}(0, {latex.mnum(im.get("jitter"))}^2)$',
-            'gaussian': rf'\texttt{{gaussian}}: values $+\,\mathcal{{N}}(0, {latex.mnum(im.get("noise"))}^2)$',
-            'poisson': (rf'\texttt{{poisson}}: values $\to (\mathrm{{Poisson}}(\tau y) + '
-                        rf'\mathcal{{N}}(0, {latex.mnum(im.get("readout"))}^2))/\tau$, '
-                        rf'$\tau = {latex.mnum(im.get("poisson"))}$ photons')}
-    return '; '.join(desc[c] for c in conds)
-
-
 def task_report(cfg, name, arm_dirs, out_dir, display, mosaics, fit_lams):
     """The template context of one task's part. ``arm_dirs``: ``[(arm,
     sampler, kind, run_dir)]``, the control's runs in the first; ``display``:
@@ -124,16 +91,14 @@ def task_report(cfg, name, arm_dirs, out_dir, display, mosaics, fit_lams):
         fp = Path(d) / f'{cond}_lam{lam:g}_s{seed}.json'
         return json.loads(fp.read_text()) if fp.exists() else None
 
-    H, planned = {}, 0
+    H = {}
     for cond in conds:
         for seed in seeds:
-            planned += 1
             h = hist(ctrl_dir, cond, 0.0, seed)
             if h is not None:
                 H[('control', cond, 0.0, seed)] = h
             for arm, _, kind, d in arm_dirs:
                 for lam in (l for l in train.lams_for(cfg, kind) if l > 0):
-                    planned += 1
                     h = hist(d, cond, lam, seed)
                     if h is not None:
                         H[(arm, cond, lam, seed)] = h
@@ -179,44 +144,27 @@ def task_report(cfg, name, arm_dirs, out_dir, display, mosaics, fit_lams):
                              'best_epoch': best_epoch(arm, cond, lam)})
         tables[cond] = rows
 
-    from alps.pipeline import arm_config
-    arms_tex = []
-    for arm, sampler, kind, _ in arm_dirs:
-        pen = arm_config(cfg, sampler, kind, arm)['penalty']
-        batch = _batch_tex(sampler, pen)
-        if kind == 'variance_sigma2':
-            batch += r"; $\sigma$: the sampler's own"
-        arms_tex.append({'name': display[arm], 'batch': batch, 'penalty': PENALTY_TEX[kind],
-                         'lams': ', '.join(latex.lam(l) for l in train.lams_for(cfg, kind) if l > 0)})
-
     rel = lambda p: f'{out_dir.name}/{Path(p).name}'
     fits = {}
     for m in mosaics:
         parts = Path(m).stem.split('_')
         view = parts.pop() if parts[-1] in ('grad', 'lap') else 'fit'
         fits.setdefault(parts[-2], []).append((parts[-1], view, rel(m)))
-    kinds = list(dict.fromkeys(k for _, _, k, _ in arm_dirs))
     shown = {display[a].split(',')[0]: fit_lams[k] for a, _, k, _ in arm_dirs}
-    fit_lam = ', '.join(f'\\texttt{{{latex.escape(p)}}} {latex.lam(l)}' for p, l in shown.items())
+    fit_lam = ', '.join(f'\\texttt{{{latex.escape(p)}}} $\\lambda$ = {latex.lam(l)}' for p, l in shown.items())
     curves = {c: rel(out_dir / f'compare_curves_{c}.pdf') for c in conds
               if (out_dir / f'compare_curves_{c}.pdf').exists()}
-    return {'name': name, 'conds': conds, 'cond_desc': _conditions_tex(cfg, conds), 'evs': evs,
-            'head': head, 'tables': tables, 'arms': arms_tex, 'kinds': kinds, 'curves': curves,
-            'fits': fits, 'fit_lam': fit_lam, 'n_runs': len(H), 'planned': planned,
-            'seeds': len(seeds), 'epochs': int(cfg['optim']['epochs']),
-            'warmup': train.warmup_epochs(cfg['optim']), 'optim': cfg['optim'],
-            'B': sample.get('B'), 'batch': cfg['penalty']['batch']}
+    return {'name': name, 'conds': conds, 'evs': evs, 'head': head, 'tables': tables,
+            'curves': curves, 'fits': fits, 'fit_lam': fit_lam, 'seeds': len(seeds)}
 
 
-def combined_report(parts, out_dir, pdf=True, log=print, repo=None, title=None, description=None):
+def combined_report(parts, out_dir, pdf=True, log=print, title=None):
     """``out_dir/results.tex`` (and its PDF): ``parts`` is ``[(name,
-    task_report context)]``, a part each; ``title`` / ``description``: the
-    experiment's heading and a paragraph under it (LaTeX). Returns the .tex path."""
+    task_report context)]``, a section each; ``title``: the experiment's
+    heading. Returns the .tex path."""
     out_dir = Path(out_dir)
-    prov = git_state(repo) if repo else {}
-    tex = latex.render('results.tex.j2', title=title or 'Results', description=description,
-                       created=now(), tasks=[t for _, t in parts], alpha=ALPHA,
-                       sha=(prov.get('git_sha') or '')[:10])
+    tex = latex.render('results.tex.j2', title=title or 'Results', created=now(),
+                       tasks=[t for _, t in parts], alpha=ALPHA)
     path = out_dir / 'results.tex'
     latex.publish(path, tex, pdf=pdf, log=log)
     return path

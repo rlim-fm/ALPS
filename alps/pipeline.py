@@ -297,6 +297,19 @@ def grid(cfg, name, workers=None, fresh=False, store=None, shard=None, seeds=Non
     _pool(jobs, _grid_cell, workers, done)
 
 
+def store_files(cfg, pt_seeds=(0,)):
+    """The store's file names (relative to its root) that a report and the
+    figures read: every run's history and spec, and the predictions of the
+    runs at ``pt_seeds`` (None: every seed), for the fits."""
+    st = store_mod.Store('.')
+    out = []
+    for c in dict.fromkeys(cells(cfg)):
+        s = cell_spec(cfg, *c)
+        exts = ['json', 'spec.json'] + (['pt'] if pt_seeds is None or c[3] in pt_seeds else [])
+        out += [st.path(s, e).name for e in exts]
+    return list(dict.fromkeys(out))
+
+
 def present(cfg, store=None):
     """How many of the grid's cells are in the store, and how many there are."""
     st = _store(store)
@@ -396,8 +409,7 @@ def report(cfg, name, out_dir, store=None, names=None, lam_fit=None):
                                   display, mosaics, fit_lams)
 
 
-def report_all(tasks, out_dir, store=None, pdf=True, title=None, description=None, names=None,
-               lam_fit=None):
+def report_all(tasks, out_dir, store=None, pdf=True, title=None, names=None, lam_fit=None):
     """One results report for several tasks (``tasks``: ``[(cfg, name)]``):
     each task's figures and tables in ``out_dir/<name>/``, then
     ``out_dir/results.tex`` (and its PDF when ``pdf``), a part per task.
@@ -415,8 +427,7 @@ def report_all(tasks, out_dir, store=None, pdf=True, title=None, description=Non
     if not parts:
         _log('report: no task has a run in the store; nothing built')
         return None
-    out = report_mod.combined_report(parts, out_dir, pdf=pdf, log=_log, repo=REPO_ROOT,
-                                     title=title, description=description)
+    out = report_mod.combined_report(parts, out_dir, pdf=pdf, log=_log, title=title)
     _log(f'report: {out}')
     return out
 
@@ -427,4 +438,4 @@ def run_experiment(exp, workers=None, fresh=False, pdf=True):
     for cfg, name in exp['tasks']:
         grid(cfg, name, workers, fresh, store=exp['store'])
     return report_all(exp['tasks'], exp['report'], store=exp['store'], pdf=pdf, title=exp['title'],
-                      description=exp['description'], names=exp['names'], lam_fit=exp['lam_fit'])
+                      names=exp['names'], lam_fit=exp['lam_fit'])

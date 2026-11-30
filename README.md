@@ -69,19 +69,39 @@ run checkpoints every 10 minutes, so resubmitting after a job is killed resumes 
 
 **The run store.** Every run is filed in `results/` under a hash of the settings it depends on
 (`alps/store.py`), so a grid trains only what is missing, and stores from different machines
-merge by copying files (`rsync -a a/ b/`). To rebuild the report from an existing store
-without training:
+merge by copying files. The report and figures read every run's history (`.json`) and the
+seed-0 predictions (`.pt`), about 2 GB in all; `alps files` lists exactly those files, so they
+can be copied from wherever the runs were trained:
+
+```bash
+.venv/bin/python -m alps files --experiment experiments/alps.yaml > alps-files.txt
+```
+
+```bash
+rsync -av --files-from=alps-files.txt <host>:<path-to-store>/ results/
+```
+
+**The report and figures**, rebuilt from the store without training:
 
 ```bash
 .venv/bin/python -m alps report --experiment experiments/alps.yaml
 ```
 
-**The report** (`reports/alps/results.pdf`, compiled when `pdflatex` is installed;
-`--no-pdf` writes the LaTeX only) has one part per image and, per condition, a table of
-final-model PSNR at every eval (seed mean ± sd, with the mean paired difference from the
-control and a paired t-test, Holm-corrected over each arm's λs), the training and test curves,
-and seed-0 fit mosaics with their gradient and Laplacian. Every run's final and best PSNR, one
-row per run, is in `reports/alps/<image>/results_summary.csv`.
+```bash
+.venv/bin/python -m alps figures --experiment experiments/alps.yaml --sampler-task cameraman
+```
+
+The report (`reports/alps/results.pdf`, compiled when `pdflatex` is installed; `--no-pdf`
+writes the LaTeX only) has, per image and condition, a table of final PSNR at every eval (seed
+mean ± sd, the paired difference from the control, and a paired t-test, Holm-corrected over
+each arm's λs), the training and test curves, and seed-0 fit mosaics with their gradient and
+Laplacian. Every run's final and best PSNR is in `reports/alps/<image>/results_summary.csv`.
+
+The figures (`reports/alps/figures/`) are sized for a two-column page:
+`sampler.pdf`, the ALPS batch at epochs 0, 200, 400 and 1000 of the annealed arm (`--epochs`
+picks others), drawn from the training run's own batch stream; and per image and condition,
+`curves_<condition>.pdf` (test PSNR per epoch at every eval) and `fits_<condition>_<x1|x2|x4>.pdf`
+(the best and final seed-0 fits of the control and each arm).
 
 ## Repository structure
 
@@ -97,8 +117,9 @@ alps/
   progress.py        mid-run checkpoints
   store.py           the content-addressed run store
   pipeline.py        the grid (all runs of a config) and the report's assembly
-  plot.py            curves and fit mosaics
+  plot.py            the report's curves and fit mosaics
   report.py          tables, paired statistics and the LaTeX report
+  figures.py         the paper's figures
   latex.py, templates/results.tex.j2
   experiment.py, cli.py
 scripts/

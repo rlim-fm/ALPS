@@ -118,9 +118,11 @@ class Store:
         return self.base(s).with_name(f'{self.base(s).name}.{ext}')
 
     def has(self, s):
-        """Whether spec ``s`` is a complete run: its history and predictions.
-"""
-        return self.path(s, 'json').exists() and self.path(s, 'pt').exists()
+        """Whether spec ``s`` is a finished run. Its history (``.json``) is
+        written last, so it marks the run complete; the predictions (``.pt``)
+        may be left out of a copied store (the report needs them only for the
+        seed-0 fits)."""
+        return self.path(s, 'json').exists()
 
     def write(self, s, hist, pt, provenance=None):
         """File a finished run: spec, predictions, then the history."""
@@ -145,8 +147,6 @@ class Store:
         for arm, cond, lam, seed, s in links:
             d = dirs.setdefault(arm, dest / arm)
             d.mkdir(parents=True, exist_ok=True)
-            if not self.has(s):
-                continue
             for ext in ('json', 'pt'):
                 src = self.path(s, ext)
                 if src.exists():
