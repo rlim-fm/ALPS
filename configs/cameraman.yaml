@@ -1,0 +1,6 @@
+# As parrot.yaml, on scikit-image's cameraman (512 x 512 grayscale, 3 channels):
+# training image 128 x 128, SR x2 256 x 256, SR x4 512 x 512.
+base: parrot.yaml
+
+image:
+  source: cameraman.png

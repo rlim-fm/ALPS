@@ -1,0 +1,22 @@
+# fetched by scripts/fetch_data.py
+/data
+# the run store and Slurm logs / todo lists
+/results/
+/slurm/
+# generated reports
+/reports/
+*.pt
+*.ckpt
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.DS_Store
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls

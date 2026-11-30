@@ -1,0 +1,125 @@
+<# The results report (report.combined_report): a part per task (image).
+   Labels are prefixed with the task's name: <task>:sec:setup, <task>:sec:cond-<cond>,
+   <task>:tab:arms, <task>:tab:cond-<cond>, <task>:fig:curves-<cond>,
+   <task>:fig:<fit|grad|lap>-<cond>-<x>. #>
+<% macro psnr(c) %><< c.mean|fixed >><% if c.sd == c.sd %>\,{\scriptsize$\pm$<< c.sd|fixed >>}<% endif %><% if c.diff == c.diff %> {\scriptsize(<% if c.sig %>\textbf{\boldmath << c.diff|fixed(2, true) >>}$^*$<% else %><< c.diff|fixed(2, true) >><% endif %>)}<% endif %><% endmacro %>
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{graphicx,booktabs,longtable,array,amsmath,amssymb,float}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[colorlinks,linkcolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\renewcommand{\sectionautorefname}{Section}
+\renewcommand{\partautorefname}{Part}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{3em}
+\counterwithin*{section}{part}
+
+\begin{document}
+{\Large\bfseries << title|escape >>}\hfill << created|escape >>
+
+<% if description %><< description|trim >>
+
+<% endif %>
+One part per image (<% for t in tasks %>\autoref{part:<< t.name >>}<% if not loop.last %>, <% endif %><% endfor %>),
+each that image's runs against its own control. Rebuilt from the run store<% if sha %> at
+commit \texttt{<< sha >>}<% endif %>.
+
+\textbf{Reading the tables.} Final-model PSNR (dB), seed mean $\pm$ sd, at each eval; in
+brackets the mean paired difference from the control (arm $-$ control, paired by seed);
+\textbf{bold}$^*$: $p < << alpha >>$, a paired $t$-test over seeds, Holm-corrected over the
+arm's $\lambda$s (per condition and eval). The last column is the oracle best epoch's PSNR
+(the epoch with the highest clean x1 PSNR, which reads the clean image) and its mean epoch,
+for reference only.
+
+\textbf{Reading the figures.} Curves: the train loss (MSE $+\,\lambda\cdot$penalty), the
+train data MSE (on the training set as given) and each run's own penalty on its batch (the
+control logs the first arm's, untrained); below, the PSNR per epoch at every eval; seed mean
+$\pm$ sd. Fits: seed 0, the ground truth and the training data on top, then the best-epoch
+and the final fit of the control and of each arm at the $\lambda$ named in the section
+title. Images are pixel-exact: each is enlarged by an integer nearest-neighbour zoom to a
+common width and embedded without resampling. Each fits figure is followed by two of the same
+layout, the gradient magnitude $\|\nabla g\|$ and the Laplacian $\Delta g$ of the grey level
+$g = \operatorname{mean}_c f_c$: the fits' by autodiff, the ground truths' by finite
+differences (Sobel; the 3-point second difference per axis), each panel on its own colour
+scale (its 99.5th percentile of $|\cdot|$, given in its caption).
+
+\tableofcontents
+<% for t in tasks %>
+\clearpage
+\part{\texttt{<< t.name|escape >>}}\label{part:<< t.name >>}
+
+\section{Setup}\label{<< t.name >>:sec:setup}
+Every run fits a SIREN to the training image, one full-batch Adam step per epoch, on
+$\mathrm{MSE}(f(x_{\mathrm{train}}), y_{\mathrm{train}}) + \lambda \cdot \mathrm{penalty}(f, b)$,
+with $b$ a batch of $B$ = << t.B if t.B else '--' >> points (<< t.batch|num >> of the
+training set) drawn afresh each epoch. Adam at a peak rate of << t.optim.lr|num(3) >>, a
+linear warmup over the first << t.warmup >> epochs, then
+<% if t.optim.get('schedule', 'constant') == 'cosine' %>cosine to 0<% else %>constant<% endif %>;
+<< t.epochs >> epochs; << t.seeds >> seeds; << t.n_runs >> of << t.planned >> runs on disk.
+$\lambda = 0$ is the control, run once and shared by every arm.
+Conditions: << t.cond_desc >>. Evals, all against clean targets:
+<% for e in t.evs %>\textbf{<< e[0] >>}<% if not loop.last %>, <% endif %><% endfor %>{}
+(clean x1: the clean training-resolution image; SR x$f$: the network on the $\times f$
+lattice against the high-resolution image at that resolution, never seen in training).
+
+{\footnotesize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.2\linewidth} >{\raggedright\arraybackslash}p{0.38\linewidth} >{\raggedright\arraybackslash}p{0.22\linewidth} >{\raggedright\arraybackslash}p{0.1\linewidth}@{}}
+\caption{\texttt{<< t.name|escape >>}: the arms.}\label{<< t.name >>:tab:arms}\\
+\toprule
+arm & batch $b$ & penalty & $\lambda$ \\
+\midrule
+\endhead
+<% for a in t.arms %>
+\texttt{<< a.name|escape|replace(',', ',\\allowbreak{}') >>} & << a.batch >> & << a.penalty >> & << a.lams >> \\
+<% endfor %>
+\bottomrule
+\end{longtable}
+}
+<% for cond in t.conds %>
+
+\clearpage
+\section{Condition \texttt{<< cond >>}}\label{<< t.name >>:sec:cond-<< cond >>}
+{\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{@{}l r<% for e in t.evs %> r<% endfor %> r@{}}
+\caption{\texttt{<< t.name|escape >>}, \texttt{<< cond >>}: final-model PSNR (dB) of every arm $\times$ $\lambda$ against the control.}\label{<< t.name >>:tab:cond-<< cond >>}\\
+\toprule
+arm & $\lambda$<% for e in t.evs %> & final << e[0] >><% endfor %> & best << t.head[0] >> (ep.) \\
+\midrule
+\endhead
+<% for r in t.tables[cond] %>
+<% if not loop.first and r.name != loop.previtem.name %>\midrule
+<% endif %>
+<% if r.control %>\textbf{control}<% else %>\texttt{<< r.name|escape >>}<% endif %> & << r.lam|lam >><% for c in r.cells %> & << psnr(c) >><% endfor %> & << r.best.mean|fixed >> (<< r.best_epoch|fixed(0) >>) \\
+<% endfor %>
+\bottomrule
+\end{longtable}
+}
+<% if cond in t.curves %>
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.44\textheight,keepaspectratio]{<< t.curves[cond] >>}
+\caption{\texttt{<< t.name|escape >>}, \texttt{<< cond >>}: training and test curves, the control and every arm at every $\lambda$.}\label{<< t.name >>:fig:curves-<< cond >>}
+\end{figure}
+<% endif %>
+<% if t.fits.get(cond) %>
+
+\clearpage
+\subsection{Fits, $\lambda$: << t.fit_lam >>}
+<% for x, view, file in t.fits[cond] %>
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.86\textheight,keepaspectratio]{<< file >>}
+\caption{\texttt{<< t.name|escape >>}, \texttt{<< cond >>}, << x >> eval: <% if view == 'fit' %>best and final fits<% elif view == 'grad' %>gradient magnitude $\|\nabla g\|$ of the grey level<% else %>Laplacian $\Delta g$ of the grey level<% endif %>.}\label{<< t.name >>:fig:<< view >>-<< cond >>-<< x >>}
+\end{figure}
+<% endfor %>
+<% endif %>
+<% endfor %>
+<% endfor %>
+\end{document}

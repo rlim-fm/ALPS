@@ -1,0 +1,67 @@
+# ALPS on the parrot (WIRE's image): a SIREN fit with a smoothness penalty,
+# the control and three arms, x four training conditions x 10 seeds.
+# cameraman.yaml and butterfly.yaml inherit this file and change only the image.
+#
+# Every key under image, model, optim and penalty is part of each run's spec
+# (alps/store.py): its hash names the run in the store, so changing a value
+# trains new runs rather than reusing the stored ones.
+seed: 0                   # the only source of randomness (alps/seeding.py)
+
+image:
+  source: parrot.png      # in data/ (scripts/fetch_data.py)
+  sidelength: 512         # HR image's longer side, aspect kept (512 x 340)
+  downscale: 4            # training image: HR at INTER_AREA x1/4 (128 x 85)
+  sr_factors: [2, 4]      # evals: x1 (training lattice), SR x2, SR x4 (the HR image)
+  jitter: 0.02            # 'jitter': coordinate sd, in domain half-widths
+  noise: 0.1              # 'gaussian': pixel sd, on [0, 1] values
+  poisson: 30             # 'poisson': mean photon count of a white pixel (as in WIRE) ...
+  readout: 2              # ... plus Gaussian readout noise of this sd, in photons
+
+conditions: [clean, jitter, gaussian, poisson]
+seeds: 10
+lams:                     # per penalty kind; 0 = the control (no penalty, run once)
+  gradient: [0, 1.0e-4, 1.0e-3, 1.0e-2]
+  variance_sigma2: [0, 1.0e-4]
+# The arms:
+#   uniform-gradient (autograd,uniform): a uniform pixel batch, mean ||grad_x f||^2
+#     by autodiff;
+#   gaussian-multi-anneal1k-variance_sigma2 (normed-var,gaussian-anneal1k-k16):
+#     16 anchors, Var f / sigma^2 within each anchor's group, sigma annealed
+#     1 -> 1e-5 (log-cosine) over the first 1000 epochs, then held;
+#   gaussian-multi-cold-variance_sigma2 (normed-var,gaussian-cold-k16): the same
+#     with sigma held at 1e-5 from epoch 0.
+penalties:
+  gradient: [uniform]
+  variance_sigma2:
+    - {sampler: gaussian-multi, tag: anneal1k, penalty: {anneal_epochs: 1000}}
+    - {sampler: gaussian-multi, tag: cold, penalty: {sigma_hot: 1.0e-5}}
+
+model:
+  width: 256
+  depth: 3                # sine layers
+  omega0: 30.0
+  omega_hidden: 30.0
+  bias_init: weight       # biases drawn from their weight's bound
+
+optim:
+  lr: 1.0e-4              # Adam; the peak rate, reached after the warmup
+  warmup: 0.05            # linear warmup over the first 5% of epochs (400)
+  schedule: cosine        # then cosine from lr down to 0 at the last epoch
+  epochs: 8000            # one full-batch step per epoch
+
+penalty:                  # shared by the arms (the grid sets sampler / kind / anchors)
+  sampler: uniform
+  kind: variance_sigma2
+  batch: 0.05             # batch size, fraction of the training set (544 points)
+  replacement: within     # uniform batch: i.i.d. draws
+  sigma2: 0.5             # (variance_sigma2 on a uniform batch only: unused by these arms)
+  sigma_hot: 1.0          # gaussian: sigma at the first epoch (the box is [-1, 1]^2) ...
+  sigma_cold: 1.0e-5      # ... and at the end of the anneal; points are not clipped to the box
+  schedule: cosine        # log-cosine anneal of sigma
+  multi_anchors: 16       # *-multi arms: 16 anchors, round(batch / 16) points each (34 here)
+  hot: 1000.0             # (unused by these arms, but part of the uniform arm's
+  cold: 0.01              #  run spec: kept so the run ids match the reported runs)
+
+checkpoint_every: 600     # s: save a running fit's state and print a progress line
+sr_every: 100             # SR eval every this many epochs (and at the last)
+device: cpu               # cpu: bit-for-bit reproducible (one thread per run); cuda or mps also work

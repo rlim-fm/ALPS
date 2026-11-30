@@ -1,0 +1,5762 @@
+[
+{
+"task": "parrot",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 0,
+"id": "fc34093a340cba08"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 0,
+"id": "c4c61af8b6d68adc"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 0,
+"id": "dbe20fb5080d8cb5"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 0,
+"id": "ac6a6484469cd4a8"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 0,
+"id": "a1f38c501b8f305f"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 0,
+"id": "43e31dc68c6ec00e"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 1,
+"id": "1880b29874e98b2c"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 1,
+"id": "57cd9b213a24b596"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 1,
+"id": "3b65309da43d04ee"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 1,
+"id": "fb83dc508920f677"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 1,
+"id": "90d6e8a1fab70cc3"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 1,
+"id": "f016209bae1a6ecc"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 2,
+"id": "1447da8c2bcb408e"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 2,
+"id": "335d4c66b3477ede"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 2,
+"id": "bed4162b6360158e"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 2,
+"id": "0da6d428441d44fe"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 2,
+"id": "87c890db8dd39b83"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 2,
+"id": "56aed23390704601"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 3,
+"id": "5835ce4e89522729"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 3,
+"id": "03c858ee174294a6"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 3,
+"id": "727abe87197d7353"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 3,
+"id": "f4baf812fb4711f7"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 3,
+"id": "8d846d087e62f210"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 3,
+"id": "7701d1d102f4295c"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 4,
+"id": "8c5c49dd05583d89"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 4,
+"id": "de8331bbe9e4920d"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 4,
+"id": "eb19208eee723430"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 4,
+"id": "139d146ebb1ea9a4"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 4,
+"id": "aef7db784f481dc8"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 4,
+"id": "9194da03e68ac53f"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 5,
+"id": "ffc02ba79daaee9c"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 5,
+"id": "5bf7af6f183f5a5b"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 5,
+"id": "28061a7f655c0058"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 5,
+"id": "9ae921a1eb4662aa"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 5,
+"id": "8d32352a8f2cdbd8"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 5,
+"id": "21685a171ae9e642"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 6,
+"id": "917e7ec0e078ef70"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 6,
+"id": "50611289801d2667"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 6,
+"id": "adf197d43af9d97e"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 6,
+"id": "c6891ecb2c7fc467"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 6,
+"id": "3ed396f080d77c70"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 6,
+"id": "21a7fce1609c04a2"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 7,
+"id": "9e47284fb07216e0"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 7,
+"id": "b90eee781b5d877e"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 7,
+"id": "24bf85e43e3229bc"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 7,
+"id": "f5c1930ccd858821"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 7,
+"id": "a5224ce49f3b1d55"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 7,
+"id": "a6f3f19b905b7fee"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 8,
+"id": "463be661e3f6d266"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 8,
+"id": "e95325c43d0fbfc4"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 8,
+"id": "106dad89000d8dc0"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 8,
+"id": "2f6f81d348619cb2"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 8,
+"id": "104f6ccdd9835199"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 8,
+"id": "0a752832646c8394"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 9,
+"id": "d08d1813a685e99d"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 9,
+"id": "131d9e5c3f6fa7c8"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 9,
+"id": "b75428ca7506fc0f"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 9,
+"id": "e36fcd828f617dbf"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 9,
+"id": "e0a7fdf10829e051"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 9,
+"id": "a4a2dea33f992f2a"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 0,
+"id": "24c1e62936d8d688"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 0,
+"id": "7bfa92af292ea3d9"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 0,
+"id": "a24f8ff10546c2fd"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 0,
+"id": "76af45b766a1c459"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 0,
+"id": "e1ba77a0682e083b"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 0,
+"id": "348ae7910a581e24"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 1,
+"id": "d5a7ca6f963b9fd7"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 1,
+"id": "d4edef25bf1e83ec"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 1,
+"id": "d41d453f0a2f0c5f"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 1,
+"id": "20505dc0bfdd4d13"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 1,
+"id": "d7b332ddfc593f22"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 1,
+"id": "7c34d94a5cd3c02b"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 2,
+"id": "ee5dc6fcf5259e47"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 2,
+"id": "9198e212f2726719"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 2,
+"id": "759a966d513f26f1"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 2,
+"id": "7090dd2cf096b290"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 2,
+"id": "294d4b4ec29307fd"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 2,
+"id": "ba9b06b3232c9cfe"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 3,
+"id": "e90ebff492086907"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 3,
+"id": "ce1cc7c72a515549"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 3,
+"id": "69dc0a098d181ab2"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 3,
+"id": "66e3554328a2c98e"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 3,
+"id": "6c31727cd602e092"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 3,
+"id": "483adf3bcec3d1b8"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 4,
+"id": "83485c556d9f9eba"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 4,
+"id": "35a7680eb8bdd918"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 4,
+"id": "7d227090bc168878"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 4,
+"id": "e7d907ca1c55b34d"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 4,
+"id": "919a5050e66dfdfe"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 4,
+"id": "0de340d18e61a0b1"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 5,
+"id": "8ce7038ca44d1a3e"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 5,
+"id": "ff2cad0490cc71f6"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 5,
+"id": "5be6838c7bf632da"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 5,
+"id": "2fbc8dcbfea4f367"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 5,
+"id": "bc9ebf2080faaa7e"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 5,
+"id": "b1f52e4cd7bf60f5"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 6,
+"id": "7a9e977af5ff1a0f"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 6,
+"id": "5ee6a0efde1744f3"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 6,
+"id": "b4536ef3afa1ee90"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 6,
+"id": "ac6f06758af3e5fe"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 6,
+"id": "e38bd1a722fac11e"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 6,
+"id": "99c1bad8996c741b"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 7,
+"id": "b513a0b365935fde"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 7,
+"id": "2478f72abb22a380"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 7,
+"id": "dd8c746de39ddd72"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 7,
+"id": "b6d9b97a8db7b4b8"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 7,
+"id": "702fb00232f6ca0d"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 7,
+"id": "bae11a4c233072cf"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 8,
+"id": "a94a610a516571e5"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 8,
+"id": "4912566e7a9fa281"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 8,
+"id": "42f1a201841172e5"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 8,
+"id": "aa6bf49e5a1f2dde"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 8,
+"id": "8d6816f2e75a094f"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 8,
+"id": "e84093dd3e4b6370"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 9,
+"id": "83d391956d608f0a"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 9,
+"id": "8e7bf58ffb13e406"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 9,
+"id": "989fd9db5a8929ee"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 9,
+"id": "4ce2a0b45b5e26b3"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 9,
+"id": "64ef687da92a1c87"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 9,
+"id": "feea9e9ab458ee9e"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 0,
+"id": "dc768459bbcf8aa5"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 0,
+"id": "fe1d7687e078b097"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 0,
+"id": "f69da69b20556274"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 0,
+"id": "38c387b92f0506c0"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 0,
+"id": "3db623dabfc95f16"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 0,
+"id": "07c29a5b0143686f"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 1,
+"id": "47bc44d46d82435b"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 1,
+"id": "e6094c7058964a4c"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 1,
+"id": "1c82b4450a448d98"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 1,
+"id": "062746fb19da074d"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 1,
+"id": "2b599aa7418d859c"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 1,
+"id": "6ec04d9e9af212d8"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 2,
+"id": "d1201e866da9da89"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 2,
+"id": "2b53cf33ac05e941"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 2,
+"id": "fa55014a345b2151"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 2,
+"id": "4e21c81c14773192"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 2,
+"id": "928458c860daa1d3"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 2,
+"id": "b8b255b40130faa7"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 3,
+"id": "6557eab0f0d1f660"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 3,
+"id": "ee5f8a1855266824"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 3,
+"id": "ba6fdd2f9fbd5db8"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 3,
+"id": "0bb6aa7b8466161a"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 3,
+"id": "81e671df9c6a0583"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 3,
+"id": "64a148e8fb516c95"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 4,
+"id": "f924e700ee97fe96"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 4,
+"id": "ae8297c5daed7707"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 4,
+"id": "20cba8895af3ce54"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 4,
+"id": "d435315e512bb411"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 4,
+"id": "94590f35b6484340"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 4,
+"id": "9692690732b2f630"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 5,
+"id": "4e2b1ad9482fec07"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 5,
+"id": "e4d350205518ff16"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 5,
+"id": "795970a743a5b8cb"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 5,
+"id": "7f437122199a230a"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 5,
+"id": "24ac4838ed72bebd"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 5,
+"id": "1adc8bf29d213ce8"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 6,
+"id": "9edbf80606b75936"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 6,
+"id": "c1bde7f8a3cbb309"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 6,
+"id": "f7cc5a86d2a3c1bc"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 6,
+"id": "20e0ea1303603740"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 6,
+"id": "04b96acbf73c48f3"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 6,
+"id": "edf0016535c5bef1"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 7,
+"id": "36166cc16738ae20"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 7,
+"id": "c44e24c361e8c497"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 7,
+"id": "c6d8ca11ca39a6fc"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 7,
+"id": "4a8657ca4a8a5629"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 7,
+"id": "8095344821cca72c"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 7,
+"id": "a9df9c9306a20b71"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 8,
+"id": "f385598ae334849f"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 8,
+"id": "7ab98ace755e11e0"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 8,
+"id": "719c3683fa5beb69"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 8,
+"id": "993c203b3233fada"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 8,
+"id": "50afc10e3f6730d2"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 8,
+"id": "4a0b8e4f4fd513dc"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 9,
+"id": "55eed5351ae92e3a"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 9,
+"id": "1c2b670d7e2e5720"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 9,
+"id": "b680e0d32962e08a"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 9,
+"id": "0b289ad1ff0a1191"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 9,
+"id": "bdc0fa2885000a28"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 9,
+"id": "3b44e94af5f01687"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 0,
+"id": "2fcdfe78aff365a7"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 0,
+"id": "e3dc63e5f10af192"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 0,
+"id": "1b9999382b0d1035"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 0,
+"id": "ac5b48201f9147a1"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 0,
+"id": "dbcc5758787377a5"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 0,
+"id": "d2fa3a5f40b4fcd7"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 1,
+"id": "19732f0cb0d6d745"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 1,
+"id": "2a368f19961554dc"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 1,
+"id": "604e9175ca168e11"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 1,
+"id": "4c64c9383555a7d6"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 1,
+"id": "f29ab67638c9320f"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 1,
+"id": "efa668087c89baa3"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 2,
+"id": "62e4e1f5446cfd5e"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 2,
+"id": "7f46420fa16651eb"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 2,
+"id": "79ff98f2217008b0"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 2,
+"id": "d4afd37783864d44"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 2,
+"id": "8f92b965db58b8d6"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 2,
+"id": "2c9c8265d1d3656e"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 3,
+"id": "dccd5c768007b130"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 3,
+"id": "191c5daaa62d0c76"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 3,
+"id": "c55a7095df0b6508"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 3,
+"id": "378cbf3eab69a7f3"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 3,
+"id": "508953f7447f6e5c"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 3,
+"id": "2e61487f1d3ddcf2"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 4,
+"id": "bdcbc18cda517fe6"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 4,
+"id": "bdcd9babf355f5a1"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 4,
+"id": "5ab41c9e271e4d11"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 4,
+"id": "adafce67f4ff933a"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 4,
+"id": "2901b7d9e7e3ce58"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 4,
+"id": "2c21e0f26a86367d"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 5,
+"id": "b8ed68cd8feb4add"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 5,
+"id": "cea41ffff763d7b4"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 5,
+"id": "8ae290409122ea3f"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 5,
+"id": "3b20dd0bf1193a0a"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 5,
+"id": "01f19fb06a18a6f1"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 5,
+"id": "70a6244a30294414"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 6,
+"id": "1dfd6b394e22855d"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 6,
+"id": "729caa0a7f62591d"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 6,
+"id": "56497e8464f8fe41"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 6,
+"id": "bc86ccd402da4dd6"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 6,
+"id": "9901a26ec62cd6af"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 6,
+"id": "d06007226a4e88eb"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 7,
+"id": "c754c8f73044cd27"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 7,
+"id": "85c2779ce9e70da9"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 7,
+"id": "ec6e1aaa85b3aec4"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 7,
+"id": "bffc761f27f61315"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 7,
+"id": "5b91f5b6e27a51a9"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 7,
+"id": "3866e5fc32146350"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 8,
+"id": "03a371791e6417f8"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 8,
+"id": "fb752959d0f5e539"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 8,
+"id": "314952283eafe969"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 8,
+"id": "c99e65fc9cddd2d3"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 8,
+"id": "4336b7636468798b"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 8,
+"id": "ea17151bf7846b1e"
+},
+{
+"task": "parrot",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 9,
+"id": "38497d995de058b2"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 9,
+"id": "3c49cdf7211ffd1b"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 9,
+"id": "9fb05cc3450e2ccb"
+},
+{
+"task": "parrot",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 9,
+"id": "f4a4f3262ec2d25c"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 9,
+"id": "6df8ad5d84d66c79"
+},
+{
+"task": "parrot",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 9,
+"id": "4aa017692ab25476"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 0,
+"id": "e314d64dbd2cc305"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 0,
+"id": "c5663cb395567e67"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 0,
+"id": "83947b359cc31a5d"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 0,
+"id": "a18f3492053ce83e"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 0,
+"id": "1d81622aaad81b0b"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 0,
+"id": "17db0674939186e7"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 1,
+"id": "86a40d29e3a8a1e5"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 1,
+"id": "3f58730a78a51ff1"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 1,
+"id": "e5a9c4b1753eb230"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 1,
+"id": "afab85ee782cb49d"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 1,
+"id": "c7989a06ac8ac479"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 1,
+"id": "073a229fab692585"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 2,
+"id": "99d583b97946b7a4"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 2,
+"id": "b04536e8a35f30a3"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 2,
+"id": "fd030e15dbabaecc"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 2,
+"id": "79fe5881e0936102"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 2,
+"id": "5ce06f1c4ae210f9"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 2,
+"id": "685f966f4b1a65e2"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 3,
+"id": "f60a969b941d4a3f"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 3,
+"id": "a6059094dd472b4f"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 3,
+"id": "450651dd2ae67fc6"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 3,
+"id": "df24b9f886624c56"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 3,
+"id": "af050bc4cf1a21d7"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 3,
+"id": "b33a0ebbd89e92f6"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 4,
+"id": "3e2c43bd7476b2e7"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 4,
+"id": "43e32cf934e0f8f3"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 4,
+"id": "8ddf5c4c1a770bc3"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 4,
+"id": "b17202e308b1108b"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 4,
+"id": "c98d4077f800f8c8"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 4,
+"id": "184b6234313be14b"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 5,
+"id": "6d9a93c7def245af"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 5,
+"id": "dda07b74cef8fa96"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 5,
+"id": "c361789ede5ea6d1"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 5,
+"id": "1103dbc47f88bbf7"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 5,
+"id": "372e02405512754e"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 5,
+"id": "0aa525088eec221a"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 6,
+"id": "15fd44949aed407c"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 6,
+"id": "030ad1134bfa1640"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 6,
+"id": "b96d575ee8bf15b6"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 6,
+"id": "54730822864a8f26"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 6,
+"id": "7f7c4e395e97b2ab"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 6,
+"id": "61892589f2923251"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 7,
+"id": "b02b7229208c61d1"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 7,
+"id": "e1b0d5858c30cb6d"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 7,
+"id": "ad04cf79e2f51a72"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 7,
+"id": "65d1eb22956f7b34"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 7,
+"id": "4d99df5ec3249a97"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 7,
+"id": "5173a366d32d2cac"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 8,
+"id": "57d3fe8881431f52"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 8,
+"id": "79f4afd8c3314ce5"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 8,
+"id": "85718a846782b327"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 8,
+"id": "4e21299c8dd74469"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 8,
+"id": "52283dbb0de39043"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 8,
+"id": "73d40db0952b2966"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 9,
+"id": "db716fb6f61d54c1"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 9,
+"id": "05cf06991a6fa83c"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 9,
+"id": "f8a9eca3b043039b"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 9,
+"id": "12a0573fe1b96417"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 9,
+"id": "e19bd4e1474d061c"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 9,
+"id": "c82d432f2baac0e0"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 0,
+"id": "1d0934b3c58fa067"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 0,
+"id": "ba4ba55e73294f7d"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 0,
+"id": "6dd7d074260c01f6"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 0,
+"id": "91b867fa425f4461"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 0,
+"id": "7c78daba4f6ec743"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 0,
+"id": "31fcc1d1b499487c"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 1,
+"id": "49dec235abd83810"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 1,
+"id": "de27453acffe032f"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 1,
+"id": "16e8fb7bbe5be58d"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 1,
+"id": "b5681817e6096156"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 1,
+"id": "3db67f9799eec210"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 1,
+"id": "88c0c452bd3d31f9"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 2,
+"id": "f491a08c4c3f88b4"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 2,
+"id": "19d09cf578fe0f65"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 2,
+"id": "4c2be2d134f7a602"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 2,
+"id": "9cc57e501a68951a"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 2,
+"id": "954c8f6258d3afed"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 2,
+"id": "83e47687b354386b"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 3,
+"id": "eb1f0145bbb5bc93"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 3,
+"id": "b16481029c33d8e9"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 3,
+"id": "1287c6bd0d304556"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 3,
+"id": "fbee4d2b61aa15c0"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 3,
+"id": "577d59c3005a780b"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 3,
+"id": "4a2d0f0d8e5e3bd3"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 4,
+"id": "79f605c1e90e05b7"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 4,
+"id": "35da37bad53fc5a2"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 4,
+"id": "41b75c6939ade5f2"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 4,
+"id": "989fe22349c16497"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 4,
+"id": "0a66489dd07c5c0a"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 4,
+"id": "79287b394875534f"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 5,
+"id": "7db814cb3fc2e29e"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 5,
+"id": "507b2a0aa75dab57"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 5,
+"id": "861929f287e9128a"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 5,
+"id": "f31c4b4c259aaf87"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 5,
+"id": "2d4ae2dace4526e6"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 5,
+"id": "fff8336f7b2f394e"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 6,
+"id": "a281e113f1f47ebb"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 6,
+"id": "93b1ada8e71d6065"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 6,
+"id": "f50a7a444ecc638b"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 6,
+"id": "74eaa1ac555c5dc7"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 6,
+"id": "7c7b70920a12fa10"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 6,
+"id": "9c27389b623e3e4d"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 7,
+"id": "eb322330cfd21c16"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 7,
+"id": "a557ee044e7b0b22"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 7,
+"id": "11b6d64b3b6d0c44"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 7,
+"id": "f321939fe72313bd"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 7,
+"id": "ecd474932d8cb346"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 7,
+"id": "ad3009e3082b5ebe"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 8,
+"id": "e795c064ba2d89c9"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 8,
+"id": "bf94ce50d69885c7"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 8,
+"id": "e71a88967fecb62f"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 8,
+"id": "36bfd3028a3a95d1"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 8,
+"id": "5e4fa7c23d90805b"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 8,
+"id": "da81fb473646b629"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 9,
+"id": "824786f64d40c7dd"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 9,
+"id": "925de2ac9a949f22"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 9,
+"id": "02e02f66614895c0"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 9,
+"id": "5f6c032f879f1ee2"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 9,
+"id": "f8922539ab809189"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 9,
+"id": "0b7c5a43d93e0abe"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 0,
+"id": "a982259c975875a1"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 0,
+"id": "dda8532ebf18a0a2"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 0,
+"id": "d22ac4aef1e316f8"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 0,
+"id": "2541ac8fd473049a"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 0,
+"id": "a3eb89acc66a5571"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 0,
+"id": "eb2227031cc465e4"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 1,
+"id": "d124dad5e27fae00"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 1,
+"id": "05d30c095c18e6f6"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 1,
+"id": "8ae1925757c78353"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 1,
+"id": "5b32b353b95ebfa5"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 1,
+"id": "7611cb817b1bd0ce"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 1,
+"id": "1769f59465eb8e90"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 2,
+"id": "6a6d2fd867d54057"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 2,
+"id": "6400faed7eceb5ee"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 2,
+"id": "baad719b8873222b"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 2,
+"id": "373217cfa163b18c"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 2,
+"id": "9b81a47a2b30b909"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 2,
+"id": "38178e411f50645a"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 3,
+"id": "a9bb9cdc0dd56663"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 3,
+"id": "bca72302964c4b30"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 3,
+"id": "cc70f25216b54948"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 3,
+"id": "a7298e2f07d926ce"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 3,
+"id": "2991fd53ad3f5a3f"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 3,
+"id": "c39a1236e0702824"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 4,
+"id": "405eaeb49e548bf0"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 4,
+"id": "3743de51d9ac0e7c"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 4,
+"id": "796b3ea4b7e461bb"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 4,
+"id": "835db486fb913fbf"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 4,
+"id": "e6229ac0fd9dfb51"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 4,
+"id": "7fe75526a7bb9592"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 5,
+"id": "06ae9bc10afab6a0"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 5,
+"id": "e9b8ab1c82f485d2"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 5,
+"id": "dc7cd222cb0b3329"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 5,
+"id": "2041442650141622"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 5,
+"id": "7fcd571ba67d3345"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 5,
+"id": "95f483a5e16b5c07"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 6,
+"id": "0639723369cda99b"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 6,
+"id": "e9e492c1c7da34ca"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 6,
+"id": "9aa42225d4430ba1"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 6,
+"id": "533fda970076fc2e"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 6,
+"id": "283530c351a7f120"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 6,
+"id": "08fcb71f4df14d96"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 7,
+"id": "6331bfb95f0f83af"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 7,
+"id": "d3de97a74460ac72"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 7,
+"id": "d22c9737c8909a2b"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 7,
+"id": "c16491e58b126fe8"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 7,
+"id": "d6917004c16f9ae4"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 7,
+"id": "354af52cd2743a3c"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 8,
+"id": "a3ebafea6cf88ff8"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 8,
+"id": "fdc774d99795cdaf"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 8,
+"id": "f2bcbc77e8905259"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 8,
+"id": "a025943ba36e9abe"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 8,
+"id": "75adec765060e49d"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 8,
+"id": "6b5f712f3998be29"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 9,
+"id": "5123ba5373bc17c2"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 9,
+"id": "6c447e601e407a8d"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 9,
+"id": "f41b7f93db9ed7ab"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 9,
+"id": "5b142d713b80a95f"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 9,
+"id": "b794f2791f6c1679"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 9,
+"id": "3ab99372f567e5c1"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 0,
+"id": "b22fe8e8ece47400"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 0,
+"id": "5a162d1d493f2ec8"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 0,
+"id": "bc17ec2d45dfa65e"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 0,
+"id": "7d9d514164a94ecd"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 0,
+"id": "db0686a94c1c7d83"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 0,
+"id": "013d3dc1a1623e6b"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 1,
+"id": "d3728e4cfb0e66f9"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 1,
+"id": "187b3768edac3ac9"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 1,
+"id": "7297b4016c923375"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 1,
+"id": "f6e1fcb5a1791d16"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 1,
+"id": "de170e8a371ee9d9"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 1,
+"id": "5d5ab5736d3c91d7"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 2,
+"id": "8092107e8f3a4e61"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 2,
+"id": "5c72c2521b2e1f2c"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 2,
+"id": "71f97c71baeb47b0"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 2,
+"id": "644e7d245fcc56a7"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 2,
+"id": "85ffd0d0a7d466a6"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 2,
+"id": "fa5c2f51ca0966c8"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 3,
+"id": "e2158de554a924eb"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 3,
+"id": "e054085c4aebe836"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 3,
+"id": "5013152947c3367d"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 3,
+"id": "1d7df10b74d0b4d2"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 3,
+"id": "fc51c544ba353498"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 3,
+"id": "c52a913d53932b99"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 4,
+"id": "540d4a30c6a02a34"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 4,
+"id": "0c6501beb8be6c97"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 4,
+"id": "56b26ac9dfb94c6e"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 4,
+"id": "953460e8a687c0d3"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 4,
+"id": "20ba35e4d17550a9"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 4,
+"id": "9f186e3881975390"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 5,
+"id": "14ea00b961f8a0a1"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 5,
+"id": "6748ccf3c056ab66"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 5,
+"id": "1a979694d528f3a1"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 5,
+"id": "acd900fbb0a77093"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 5,
+"id": "0b6ba894532f3b34"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 5,
+"id": "8fcc2f88c0795912"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 6,
+"id": "a42bdb030a375b5e"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 6,
+"id": "727bac94631a84b8"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 6,
+"id": "8ab0b3401df6789d"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 6,
+"id": "277d579b3acafc08"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 6,
+"id": "7c4a846995bc9d07"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 6,
+"id": "0b41e0231a695b68"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 7,
+"id": "9ecf3bec6af66de5"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 7,
+"id": "d96dccfc9aa2704d"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 7,
+"id": "a67dcee4f8cd82eb"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 7,
+"id": "84dbccf5254e34ab"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 7,
+"id": "edbfcb18969bfa66"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 7,
+"id": "a047f6fea58b2711"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 8,
+"id": "e6b1ea9dfe266f04"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 8,
+"id": "ca886cebe1ec9765"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 8,
+"id": "4ecef29e8dd42974"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 8,
+"id": "5d8860ae409070af"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 8,
+"id": "c86677e8049c4d9e"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 8,
+"id": "b6594f1b72237091"
+},
+{
+"task": "cameraman",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 9,
+"id": "8c8af185570ce004"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 9,
+"id": "055cdb8cbf73da78"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 9,
+"id": "8ba2b3ba79c4b48f"
+},
+{
+"task": "cameraman",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 9,
+"id": "61974751098d2b22"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 9,
+"id": "d96842653aec43e8"
+},
+{
+"task": "cameraman",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 9,
+"id": "7e16dcf5aaa92c96"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 0,
+"id": "3e8eb286c692094d"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 0,
+"id": "f109a0415a17946e"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 0,
+"id": "4b885d64f7feb859"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 0,
+"id": "5db495a00e3a54c5"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 0,
+"id": "273aa10f8b7867dc"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 0,
+"id": "08534c2d08f65347"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 1,
+"id": "83dab8f97ee7bc77"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 1,
+"id": "efea6746ecf91068"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 1,
+"id": "a04bac9aeab82777"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 1,
+"id": "48f322c710725319"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 1,
+"id": "a325857b5e29ac1c"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 1,
+"id": "0c7cb35b8359bce0"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 2,
+"id": "77cb85c106487151"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 2,
+"id": "3c41e5b7913f2c37"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 2,
+"id": "2731aeecfb9f4c28"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 2,
+"id": "ddfeec83962dbef8"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 2,
+"id": "5ad56c2dc75cb232"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 2,
+"id": "9de217a7a8c01a0c"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 3,
+"id": "9690e0afd7902f04"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 3,
+"id": "1a2e3311a4c28c1e"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 3,
+"id": "8626dde4d45cf9a4"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 3,
+"id": "318715ddeed88f58"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 3,
+"id": "993a6bbcb32f1a69"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 3,
+"id": "9ed7d6371858e21a"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 4,
+"id": "98b457dbdce3695b"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 4,
+"id": "309952ee9146b817"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 4,
+"id": "767d820616c6d624"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 4,
+"id": "44138d6334e65c06"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 4,
+"id": "bae2060e0a2a5cbb"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 4,
+"id": "1ba108645bdd1d15"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 5,
+"id": "d142a62cac3eddd3"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 5,
+"id": "4c3ab2542d10f1d1"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 5,
+"id": "bdba5bc0308ebbb6"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 5,
+"id": "af60ceb06d3e0393"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 5,
+"id": "3453a4f508abb7a5"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 5,
+"id": "3812f74f5d06c069"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 6,
+"id": "c9357f410adc6854"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 6,
+"id": "2198f2dd2d24f355"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 6,
+"id": "1275730caa85cb4d"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 6,
+"id": "866a1a89399ce0ee"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 6,
+"id": "83cebb912cb28c60"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 6,
+"id": "3b4627247882e9a1"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 7,
+"id": "bafe859a8f690895"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 7,
+"id": "a2b87b97b9ff999b"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 7,
+"id": "36eacc402c4e7d39"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 7,
+"id": "86286355d7af18b8"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 7,
+"id": "4fdbe31b96cf4cfe"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 7,
+"id": "3748223b92607de1"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 8,
+"id": "7fd8832801af3563"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 8,
+"id": "6561842c4ccdd28e"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 8,
+"id": "97ae0198f642a9db"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 8,
+"id": "4d7c74427767e0ad"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 8,
+"id": "2bc8cead6dfe94db"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 8,
+"id": "aee36a64b12938fc"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "clean",
+"lam": 0.0,
+"seed": 9,
+"id": "56f631671064106a"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 9,
+"id": "8f87dd73909774a4"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.001,
+"seed": 9,
+"id": "34e9e0e8e4332a14"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "clean",
+"lam": 0.01,
+"seed": 9,
+"id": "c63ddeedf7d43083"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 9,
+"id": "fa8cd1805668520a"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "clean",
+"lam": 0.0001,
+"seed": 9,
+"id": "7da1bd1257abdda7"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 0,
+"id": "6593fe8dc1b7c2d3"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 0,
+"id": "03c06677fa13522b"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 0,
+"id": "981b72f394df491c"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 0,
+"id": "ab872462caed3800"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 0,
+"id": "038e1cc56051fc17"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 0,
+"id": "00bfd7f07790b243"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 1,
+"id": "4dc1450440611477"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 1,
+"id": "c515bce41c3c5786"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 1,
+"id": "e8a07f2aba0512fe"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 1,
+"id": "768a80a4273002aa"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 1,
+"id": "2cd8114273469678"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 1,
+"id": "53a7271ac317169a"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 2,
+"id": "2aa0ea4671cce2b1"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 2,
+"id": "24a4045c0e27ec65"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 2,
+"id": "735b3936eaa8f870"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 2,
+"id": "6520da4b3e2e1fb1"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 2,
+"id": "8db0fd30b13e846e"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 2,
+"id": "d20e07585f465231"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 3,
+"id": "efc9a2c81d34c790"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 3,
+"id": "a721a3d9d3d827c2"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 3,
+"id": "b585a616a48706db"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 3,
+"id": "93edff5fb52a3e65"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 3,
+"id": "4dfe073c102fa320"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 3,
+"id": "8a4f6fb744e7095f"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 4,
+"id": "2202cb48f879869b"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 4,
+"id": "b83b6b651e6747c5"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 4,
+"id": "8a8d9aaa19708b04"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 4,
+"id": "d3f57941dcb82302"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 4,
+"id": "b7e233580ec27ab8"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 4,
+"id": "4070c5e4f02d2ce5"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 5,
+"id": "1587406f813d7963"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 5,
+"id": "624625ead639e1d6"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 5,
+"id": "9c3800c8366718ad"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 5,
+"id": "962681971120b99c"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 5,
+"id": "5beea893ba93c772"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 5,
+"id": "40ef0ab17f96650f"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 6,
+"id": "bf7331a505aa906d"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 6,
+"id": "3051212cac0d1830"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 6,
+"id": "3d30723c042fac52"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 6,
+"id": "c68f17c417e3aa50"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 6,
+"id": "480a3a5d51e1e4a3"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 6,
+"id": "aea2fc5a0d400225"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 7,
+"id": "661505c542105dc4"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 7,
+"id": "e2d5af51edddd225"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 7,
+"id": "de12af5b8645519c"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 7,
+"id": "3307ccd4a3fbd938"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 7,
+"id": "ebe7f87ebaaf86bc"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 7,
+"id": "fe9c3ad7887f38a5"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 8,
+"id": "17e1b73d8738717d"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 8,
+"id": "bb468930f282fd6f"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 8,
+"id": "1c8de041eb2d50b0"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 8,
+"id": "4891863b86359305"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 8,
+"id": "4d02949544dd6229"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 8,
+"id": "aa490f7db83ba5b4"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "jitter",
+"lam": 0.0,
+"seed": 9,
+"id": "560b8fbc1d4a1dcc"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 9,
+"id": "b2df635f73acbd8f"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.001,
+"seed": 9,
+"id": "29da7b18849871bc"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "jitter",
+"lam": 0.01,
+"seed": 9,
+"id": "bab461c3add6183c"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 9,
+"id": "082373debff57a20"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "jitter",
+"lam": 0.0001,
+"seed": 9,
+"id": "b47d580531890e5c"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 0,
+"id": "f2415e56a8e17280"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 0,
+"id": "6696506f64827cbc"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 0,
+"id": "41be3495c85d56a6"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 0,
+"id": "b56e313bbdd530de"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 0,
+"id": "7b3f806601b233b9"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 0,
+"id": "556140b774a9d6db"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 1,
+"id": "36e650b789c51cc7"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 1,
+"id": "7a37d83bd93bec0b"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 1,
+"id": "4f8033098fcfd8f5"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 1,
+"id": "8328ec7e6f5d09ca"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 1,
+"id": "07c5f62ed5fc3641"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 1,
+"id": "38737b881725c611"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 2,
+"id": "17b8a07ab1d0fb35"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 2,
+"id": "5a35ff2afc166dbf"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 2,
+"id": "afb5457fb8c2d314"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 2,
+"id": "4a468a1db06573d1"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 2,
+"id": "6e1302c9e76b5d87"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 2,
+"id": "e1064d8275d59261"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 3,
+"id": "4add52983857081b"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 3,
+"id": "61b9c5557561cbc9"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 3,
+"id": "0b48f355b5c5ab31"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 3,
+"id": "4bff69355aeaaf2d"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 3,
+"id": "d2ed5e3fa3002b1e"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 3,
+"id": "5441d9283a6f9744"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 4,
+"id": "a2eaefdacf307306"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 4,
+"id": "1dfe9eb19ec8b005"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 4,
+"id": "fd6c54d5a63acccc"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 4,
+"id": "dc921e7b3682a30e"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 4,
+"id": "81085db39cccd1f2"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 4,
+"id": "64020e5204c5e991"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 5,
+"id": "bd437a1d124b3f53"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 5,
+"id": "122ea05acbd43e0a"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 5,
+"id": "f4568e3b2985dad2"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 5,
+"id": "045422f6bb17ad66"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 5,
+"id": "6f165f51c98cdf06"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 5,
+"id": "78081663502677ac"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 6,
+"id": "6ade5c7273b51376"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 6,
+"id": "79d14c3ff094fcb3"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 6,
+"id": "cda8fe95ae0507f8"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 6,
+"id": "c83553a5eb4d4001"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 6,
+"id": "feb0433dc278428d"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 6,
+"id": "96d4c02ee026fabe"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 7,
+"id": "1c170721f63d15b5"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 7,
+"id": "604bc6aad685e5ff"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 7,
+"id": "657e8834cd1008ed"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 7,
+"id": "80b0691fca022196"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 7,
+"id": "a0d0171e7a19819b"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 7,
+"id": "495618fb42c46e11"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 8,
+"id": "191b7e49ffff82d3"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 8,
+"id": "639a112ff98df307"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 8,
+"id": "0d6d7c7e9dab9ac9"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 8,
+"id": "f7fc4aea097d0f66"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 8,
+"id": "8bd9467a8faf5468"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 8,
+"id": "014ca0ff9ae09dba"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "gaussian",
+"lam": 0.0,
+"seed": 9,
+"id": "fdc9b81c52c0b47a"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 9,
+"id": "1ecb6a9391087ec5"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.001,
+"seed": 9,
+"id": "a1329f4239d49157"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "gaussian",
+"lam": 0.01,
+"seed": 9,
+"id": "6e92601189a666f0"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 9,
+"id": "87279dd71f952584"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "gaussian",
+"lam": 0.0001,
+"seed": 9,
+"id": "763fa53e78b4fd55"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 0,
+"id": "3bd8cebe860a169f"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 0,
+"id": "d47bb6ee28b8879a"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 0,
+"id": "164ab7d0484b5bb2"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 0,
+"id": "ee389491b576b7d4"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 0,
+"id": "9010d0e048e7cfe3"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 0,
+"id": "800dee3d23457ef7"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 1,
+"id": "fdd1948bebfe495c"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 1,
+"id": "85070d51ef849c8e"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 1,
+"id": "4414f5bb92a2f4ab"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 1,
+"id": "f8d0a2850f9318bd"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 1,
+"id": "fd664fff71d54542"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 1,
+"id": "1a58ed4d8a40c0ad"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 2,
+"id": "63ff68568b8598ae"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 2,
+"id": "3df1859413c34e5f"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 2,
+"id": "1d05038d25e414fd"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 2,
+"id": "d23439bb6b07991a"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 2,
+"id": "851e92362d60d405"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 2,
+"id": "2eeb0c2e80676bb9"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 3,
+"id": "2ca4d20133217a7f"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 3,
+"id": "f2ba9c2ce76970f1"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 3,
+"id": "17d9717b69931fa5"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 3,
+"id": "b5ba13d7a904163c"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 3,
+"id": "566593bc5a3e5740"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 3,
+"id": "3cd7841b75489159"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 4,
+"id": "761852d77db4b638"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 4,
+"id": "212574316007a529"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 4,
+"id": "65a7a82a4a9796ca"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 4,
+"id": "654d35a2b38f0f4a"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 4,
+"id": "3041426711c5e0e4"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 4,
+"id": "d3d288cf2b58baeb"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 5,
+"id": "8025447225b5a29e"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 5,
+"id": "f4229969fae7c9df"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 5,
+"id": "790f271c0eaede55"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 5,
+"id": "9887f0c1478e0676"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 5,
+"id": "8c15fa01c56a6004"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 5,
+"id": "df3e165d8d45e5d9"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 6,
+"id": "26513a3dbd2876f3"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 6,
+"id": "6edf6f8f81b02e16"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 6,
+"id": "1ca368132641a4c6"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 6,
+"id": "df2ea9b8a4c89458"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 6,
+"id": "a64435b2f935346a"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 6,
+"id": "3f1f36c6fbefefb6"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 7,
+"id": "52e6bdb43b0a3073"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 7,
+"id": "fbc70bdbc53ca803"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 7,
+"id": "87e2ea381d286461"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 7,
+"id": "5b6e254eb223ca76"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 7,
+"id": "5d4cd1142e388b97"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 7,
+"id": "3b6a979d6cd56dcd"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 8,
+"id": "562c38d078494f7f"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 8,
+"id": "bae3f3b0d1648ab2"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 8,
+"id": "24c13a70307f62c7"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 8,
+"id": "b643c500a9b2dbef"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 8,
+"id": "ea4ed3eb7fef0a5d"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 8,
+"id": "57d44f76551421c5"
+},
+{
+"task": "butterfly",
+"arm": "control",
+"cond": "poisson",
+"lam": 0.0,
+"seed": 9,
+"id": "b78741ffbbc01fca"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 9,
+"id": "57721683c78e93f0"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.001,
+"seed": 9,
+"id": "439b99d8a49257fd"
+},
+{
+"task": "butterfly",
+"arm": "uniform-gradient",
+"cond": "poisson",
+"lam": 0.01,
+"seed": 9,
+"id": "e7dbfba3a71c438a"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-anneal1k-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 9,
+"id": "1f9046c0193c188b"
+},
+{
+"task": "butterfly",
+"arm": "gaussian-multi-cold-variance_sigma2",
+"cond": "poisson",
+"lam": 0.0001,
+"seed": 9,
+"id": "8289002a162c0f8c"
+}
+]

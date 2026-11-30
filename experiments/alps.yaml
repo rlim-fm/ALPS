@@ -1,0 +1,22 @@
+# The ALPS experiment: three images, each against its own control.
+#   python -m alps experiment experiments/alps.yaml        (locally)
+#   scripts/slurm.sh --plan                                (Slurm: preview, then without --plan)
+title: ALPS
+description: >
+  Three arms against the control, each image fitted by a SIREN under four training
+  conditions:
+  \texttt{autograd,\allowbreak{}uniform} (the squared input gradient by autodiff on a uniform pixel
+  batch, $\lambda \in \{10^{-4}, 10^{-3}, 10^{-2}\}$),
+  \texttt{normed-var,\allowbreak{}gaussian-anneal1k-k16} ($\mathrm{Var} f / \sigma^2$ on 16 Gaussian
+  anchors, $\sigma$ annealed $1 \to 10^{-5}$ over the first 1000 epochs, then held) and
+  \texttt{normed-var,\allowbreak{}gaussian-cold-k16} (the same with $\sigma$ held at $10^{-5}$), both at
+  $\lambda = 10^{-4}$.
+tasks:
+  parrot: configs/parrot.yaml
+  cameraman: configs/cameraman.yaml
+  butterfly: configs/butterfly.yaml
+report: reports/alps
+store: results
+names:
+  penalty: {gradient: autograd, variance_sigma2: normed-var}
+  sampler: {gaussian-multi-anneal1k: gaussian-anneal1k-k16, gaussian-multi-cold: gaussian-cold-k16}

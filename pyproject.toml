@@ -1,0 +1,30 @@
+[project]
+name = "alps"
+version = "0.1.0"
+description = "SIREN image fitting with a smoothness penalty on an annealed batch"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "opencv-python-headless>=4.7",
+    "pyyaml>=6.0",
+    "jinja2>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["alps"]
+
+[tool.setuptools.package-data]
+alps = ["templates/*.j2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

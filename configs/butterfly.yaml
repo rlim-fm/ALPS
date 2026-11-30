@@ -1,0 +1,6 @@
+# As parrot.yaml, on WIRE's butterfly (the parrot's size): HR 512 x 340,
+# training image 128 x 85.
+base: parrot.yaml
+
+image:
+  source: butterfly.png
