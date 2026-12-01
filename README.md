@@ -1,8 +1,15 @@
-# ALPS
+# ALPS: Annealed Local Penalties for Efficient Sobolev Regularization on Implicit Neural Representations
 
 ## Abstract
 
-<!-- TODO: abstract -->
+Implicit neural representations (INRs) fit a signal with a coordinate network
+that can be evaluated between data points. However, on noisy signals, they eventually
+fit the noise. Penalizing the network's input gradient via Sobolev
+regularization prevents this, but computing the penalty by automatic
+differentiation requires expensive double backpropagation. Noise- and local variance-based approximation methods exist, but static cluster sizes risk over-regularization in early training. To remedy this, we introduce Annealed Local Penalties for Efficient Sobolev Regularization (ALPS), which approximates gradient norms via the variance of the network's output over neighborhoods, and shrinks these neighborhoods during training.
+We prove that, as the clusters shrink, the penalty converges to the network's
+Dirichlet energy (weighted by cluster covariance) uniformly over compact sets of anchors and for any cluster
+law with finite second moment. We test ALPS on noisy image INRs as learned by a SIREN network. Our results show that ALPS strongly mitigates overfitting compared to unregularized networks and achieves similar or stronger performance against standard Sobolev regularization techniques. When early-stopped, it achieves similar performance to early-stopped networks without a Sobolev penalty, avoiding the degraded early-stopping performance of fixed-size neighborhood penalties.
 
 ## Reproducing the results
 

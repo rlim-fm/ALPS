@@ -3,6 +3,8 @@
 # the run store and Slurm logs / todo lists
 /results/
 /slurm/
+# written by `alps files` (README)
+alps-files.txt
 # generated reports
 /reports/
 *.pt

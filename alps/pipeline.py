@@ -148,8 +148,15 @@ def _pool(jobs, fn, workers, on_done):
     if not jobs:
         return
     if workers <= 1:
-        for job in jobs:
-            on_done(job, fn(*job))
+        # One thread, as in the pool's workers: a run is bit-for-bit
+        # reproducible only at a fixed thread count.
+        threads = torch.get_num_threads()
+        torch.set_num_threads(1)
+        try:
+            for job in jobs:
+                on_done(job, fn(*job))
+        finally:
+            torch.set_num_threads(threads)
         return
     with ProcessPoolExecutor(workers, mp_context=get_context('spawn'),
                              initializer=_init_worker) as ex:
